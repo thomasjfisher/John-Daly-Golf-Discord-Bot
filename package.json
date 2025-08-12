@@ -1,0 +1,15 @@
+{
+  "name": "discord-golf-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "discord.js": "^14.x.x",
+    "dotenv": "^17.2.1",
+    "node-cron": "^3.x.x"
+  }
+}
